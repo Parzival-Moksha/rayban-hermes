@@ -1,0 +1,24 @@
+# ───────── SECRETS — never commit ─────────
+**/Secrets.kt
+**/local.properties
+**/*.env
+.env
+
+# ───────── Internal / ops (contain server token, IP, scratch) ─────────
+hermes-*.sh
+hermesbody.json
+PLAN.md
+reference/
+
+# ───────── Build output ─────────
+**/build/
+**/.gradle/
+.gradle/
+*.apk
+
+# ───────── IDE / OS ─────────
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+local.properties

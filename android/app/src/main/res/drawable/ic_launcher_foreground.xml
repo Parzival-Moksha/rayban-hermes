@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RaybanHermes — winged staff (Hermes/caduceus motif). Gold on the adaptive background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- orb -->
+    <path android:fillColor="#E9C46A" android:pathData="M54,31 a7,7 0 1 0 0.01,0 z" />
+    <!-- staff -->
+    <path android:fillColor="#E9C46A" android:pathData="M51,47 a3,3 0 0 1 6,0 v34 a3,3 0 0 1 -6,0 z" />
+    <!-- upper wings -->
+    <path android:fillColor="#E9C46A" android:pathData="M52,47 C41,40 30,40 20,47 C31,46 42,48 52,52 Z" />
+    <path android:fillColor="#E9C46A" android:pathData="M56,47 C67,40 78,40 88,47 C77,46 66,48 56,52 Z" />
+    <!-- lower wings -->
+    <path android:fillColor="#E9C46A" android:pathData="M52,53 C44,49 36,49 29,54 C37,53 45,55 52,58 Z" />
+    <path android:fillColor="#E9C46A" android:pathData="M56,53 C64,49 72,49 79,54 C71,53 63,55 56,58 Z" />
+</vector>
